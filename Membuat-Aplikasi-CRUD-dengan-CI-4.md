@@ -9,6 +9,8 @@ Kali ini kita akan membuat tabel user untuk lajutan dari project yang pertama ya
 -> bootstrap "https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
 yang dimana kedua link diatas yang akan mempercantik tampilan tabel user, ketik kode berikut ini
 
+![image](https://user-images.githubusercontent.com/62320775/87788577-c590a880-c867-11ea-89d1-0c93fa56b720.png)
+
 ![image](https://user-images.githubusercontent.com/62320775/87785553-8ad84180-c862-11ea-9b71-8f18e38567c5.png)
 
 ![image](https://user-images.githubusercontent.com/62320775/87785579-9af02100-c862-11ea-86b3-917bf70ace1e.png)
